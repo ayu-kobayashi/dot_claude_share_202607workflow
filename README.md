@@ -68,10 +68,6 @@ dot_claude_share_202607workflow/
 
 hook の実装は各ファイル冒頭のコメントに責務・境界・fail-closed 方針を書いている。**配布したら自分の環境で挙動を確認してから AutoMode を有効化すること**。
 
-## Codex 委譲は含まれていない
-
-作者環境では OpenAI Codex CLI への委譲ラッパー（`@implementer-codex` など）を併用しているが、本配布物には含めていない。Claude Code のみで完結する。
-
 ## 免責 / 取り扱いのお願い
 
 - 本配布物は現状のまま提供される。作者は動作を保証しない
