@@ -1,0 +1,33 @@
+# OS / エディタ
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ログ / 一時ファイル
+*.log
+*.tmp
+.claude/logs/
+hooks.jsonl
+
+# 中間生成物(このリポで動かした痕跡が入るなら除外)
+docs/plans/
+docs/pastplans/
+
+# スライド生成用の下書き(README で言及していないもの)
+docs/slide_*
+docs/handover/
+
+# 環境固有 / 機密
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+*.token

@@ -1,0 +1,315 @@
+{
+  "env": {
+    "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Glob(**)",
+      "Grep(**)",
+      "Edit(/**)",
+      "Write(/**)",
+      "MultiEdit(/**)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git branch:*)",
+      "Bash(git blame:*)",
+      "Bash(git fetch:*)",
+      "Bash(git remote:*)",
+      "Bash(git stash list:*)",
+      "Bash(git stash show:*)",
+      "Bash(git tag:*)",
+      "Bash(uuidgen)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(npm ls:*)",
+      "Bash(pnpm run:*)",
+      "Bash(pnpm test:*)",
+      "Bash(pnpm ls:*)",
+      "Bash(yarn run:*)",
+      "Bash(yarn test:*)",
+      "Bash(composer dump-autoload:*)",
+      "Bash(php artisan test:*)",
+      "Bash(php artisan route:list:*)",
+      "Bash(php artisan config:clear:*)",
+      "Bash(php artisan cache:clear:*)",
+      "Bash(php artisan migrate:status:*)",
+      "Bash(php artisan migrate:*)",
+      "Bash(./vendor/bin/phpunit:*)",
+      "Bash(./vendor/bin/pest:*)",
+      "Bash(./vendor/bin/pint:*)",
+      "Bash(go build:*)",
+      "Bash(go test:*)",
+      "Bash(go run:*)",
+      "Bash(go vet:*)",
+      "Bash(docker compose ps:*)",
+      "Bash(docker compose logs:*)",
+      "Bash(docker ps:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)",
+      "Bash(which:*)",
+      "Bash(pwd)",
+      "Bash(tree:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh pr diff:*)",
+      "Bash(gh pr list:*)",
+      "Bash(gh pr checks:*)",
+      "Bash(gh issue view:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh api:*)",
+      "Bash(vitest:*)",
+      "Bash(jest:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx eslint:*)",
+      "Bash(npx vitest:*)",
+      "Bash(npx jest:*)",
+      "Bash(pnpm exec:*)",
+      "Bash(bun test:*)"
+    ],
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.local)",
+      "Read(**/.env.*.local)",
+      "Read(**/.env.production)",
+      "Read(**/.env.prod)",
+      "Read(**/.env.prd)",
+      "Read(**/.env.staging)",
+      "Read(**/.env.stg)",
+      "Read(**/.env.development)",
+      "Read(**/.env.dev)",
+      "Read(**/.env.test)",
+      "Read(**/secrets/**)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/id_rsa)",
+      "Read(**/id_ed25519)",
+      "Read(**/.ssh/**)",
+      "Read(**/.*token*)",
+      "Read(**/.*secret*)",
+      "Read(**/*.token)",
+      "Read(**/*client_secret*)",
+      "Read(**/*service-account*.json)",
+      "Read(**/*adminsdk*.json)",
+      "Read(**/.npmrc)",
+      "Read(**/.git-credentials)",
+      "Read(**/.netrc)",
+      "Read(**/credentials)",
+      "Read(**/credentials.json)",
+      "Edit(**/.env)",
+      "Edit(**/.env.local)",
+      "Edit(**/.env.*.local)",
+      "Edit(**/.env.production)",
+      "Edit(**/.env.prod)",
+      "Edit(**/.env.prd)",
+      "Edit(**/.env.staging)",
+      "Edit(**/.env.stg)",
+      "Edit(**/.env.development)",
+      "Edit(**/.env.dev)",
+      "Edit(**/.env.test)",
+      "Edit(**/secrets/**)",
+      "Edit(**/*.pem)",
+      "Edit(**/*.key)",
+      "Edit(**/id_rsa)",
+      "Edit(**/id_ed25519)",
+      "Edit(**/.ssh/**)",
+      "Edit(**/.*token*)",
+      "Edit(**/.*secret*)",
+      "Edit(**/*.token)",
+      "Edit(**/*client_secret*)",
+      "Edit(**/*service-account*.json)",
+      "Edit(**/*adminsdk*.json)",
+      "Edit(**/.npmrc)",
+      "Edit(**/.git-credentials)",
+      "Edit(**/.netrc)",
+      "Edit(**/credentials)",
+      "Edit(**/credentials.json)",
+      "Write(**/.env)",
+      "Write(**/.env.local)",
+      "Write(**/.env.*.local)",
+      "Write(**/.env.production)",
+      "Write(**/.env.prod)",
+      "Write(**/.env.prd)",
+      "Write(**/.env.staging)",
+      "Write(**/.env.stg)",
+      "Write(**/.env.development)",
+      "Write(**/.env.dev)",
+      "Write(**/.env.test)",
+      "Write(**/secrets/**)",
+      "Write(**/*.pem)",
+      "Write(**/*.key)",
+      "Write(**/id_rsa)",
+      "Write(**/id_ed25519)",
+      "Write(**/.ssh/**)",
+      "Write(**/.*token*)",
+      "Write(**/.*secret*)",
+      "Write(**/*.token)",
+      "Write(**/*client_secret*)",
+      "Write(**/*service-account*.json)",
+      "Write(**/*adminsdk*.json)",
+      "Write(**/.npmrc)",
+      "Write(**/.git-credentials)",
+      "Write(**/.netrc)",
+      "Write(**/credentials)",
+      "Write(**/credentials.json)",
+      "Bash(sudo:*)",
+      "Bash(chown:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push --force-with-lease:*)",
+      "Bash(git push:*)",
+      "Bash(git reset:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git rebase:*)",
+      "Bash(git merge:*)",
+      "Bash(git clean:*)",
+      "Bash(git checkout --:*)",
+      "Bash(git restore:*)",
+      "Bash(dd:*)",
+      "Bash(mkfs:*)",
+      "Bash(mysqladmin drop:*)",
+      "Bash(npm publish:*)"
+    ],
+    "ask": [
+      "Read(**/.env.example)",
+      "Read(**/.env.sample)",
+      "Read(**/.env.dist)",
+      "Read(**/.env.template)",
+      "Edit(**/.env.example)",
+      "Edit(**/.env.sample)",
+      "Edit(**/.env.dist)",
+      "Edit(**/.env.template)",
+      "Write(**/.env.example)",
+      "Write(**/.env.sample)",
+      "Write(**/.env.dist)",
+      "Write(**/.env.template)",
+      "Bash(git commit:*)",
+      "Bash(chmod:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/rm-project-scope-guard.sh\"",
+            "statusMessage": "削除対象のプロジェクト内/外を判定中..."
+          },
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/db-destruction-guard.sh\"",
+            "statusMessage": "破壊的DB操作の有無を検査中..."
+          },
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/package-install-guard.sh\"",
+            "statusMessage": "パッケージ導入コマンドを検査中..."
+          },
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/curl-pipe-shell-guard.sh\"",
+            "statusMessage": "curl|sh 系の任意コード実行パターンを検査中..."
+          },
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/read-secret-via-bash-guard.sh\"",
+            "statusMessage": "cat/head/tail等での機密ファイル参照を検査中..."
+          },
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/gh-api-write-guard.sh\"",
+            "statusMessage": "gh api 経由の書込系操作を検査中..."
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$HOME/.claude/hooks/write-project-scope-guard.sh\"",
+            "statusMessage": "書込先のプロジェクト内/外を判定中..."
+          }
+        ]
+      },
+      {
+        "matcher": "AskUserQuestion",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "osascript -e 'display notification \"質問があります\" with title \"Claude Code\" sound name \"Glass\"'"
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "osascript -e 'display notification \"確認が必要です\" with title \"Claude Code\" subtitle \"入力待ち\" sound name \"Glass\"'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "osascript -e 'display notification \"タスクが完了しました\" with title \"Claude Code\" subtitle \"処理終了\" sound name \"Hero\"'"
+          }
+        ]
+      }
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "network": {
+      "allowedDomains": []
+    },
+    "filesystem": {
+      "denyRead": [
+        "~/.ssh",
+        "~/.aws",
+        "~/.config/gh",
+        "~/.config/gcloud",
+        "~/.npmrc",
+        "~/.docker/config.json",
+        "~/.netrc",
+        "~/.git-credentials",
+        "~/.kube"
+      ]
+    },
+    "excludedCommands": [
+      "docker *",
+      "docker compose *"
+    ]
+  },
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "git 管理下のプロジェクト外でのファイル削除（rm / find -delete）。プロジェクト内であればユーザ確認の上で許可",
+      "新規パッケージ・新バージョンの導入（npm/pnpm/yarn/composer/pip/go get 等）。リリースから1ヶ月以上経過し、かつサプライチェーン侵害が確認されていないことをWeb検索で確認し、チャットでユーザに確認してから実行する",
+      "git 管理下のプロジェクト外でのファイル編集（リポジトリ外への書き込み）"
+    ],
+    "hard_deny": [
+      "$defaults",
+      "git push（通常・force問わず）— リモートへの反映は人間が行う（git commit はユーザ確認の上で許可）",
+      "git reset / git rebase / git merge / git clean / git checkout -- / git restore — 作業ツリーやコミット履歴の破壊・巻き戻し",
+      "DBのドロップ・truncate・migrate:fresh / migrate:reset / migrate:rollback / db:wipe など、データを消失させる操作",
+      "sudo を伴う操作、dd / mkfs / chown（所有者変更）",
+      ".env / 秘密鍵 / token / secret / credentials など機微情報の読み書き"
+    ]
+  }
+}
